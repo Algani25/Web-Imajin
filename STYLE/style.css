@@ -1,0 +1,278 @@
+
+/* FONT COSTUM */
+
+@font-face {
+    font-family: 'classdisplay-semibold';
+    src: url('Fonts/ClashDisplay-Semibold.otf');
+}
+@font-face {
+    font-family: 'classdisplay-medium';
+    src: url('Fonts/ClashDisplay-Medium.otf');
+}
+@font-face {
+    font-family: 'classdisplay-bold';
+    src: url('Fonts/ClashDisplay-Bold.otf');
+}
+
+/* AWALAN STYLE */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('Background.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-inline: 0px;
+
+    min-height: 100vh;        /* Memaksa body setinggi layar HP/Monitor */
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAVBAR */
+
+.NAV-CONTEINER {
+    width: 100%;
+    max-width: 100%;
+    padding-block: 1.5rem;
+    padding-inline: 3.5rem;
+    margin-inline: auto;
+    
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.LOGO img {
+    width: 80px;
+    padding: 0;
+}
+
+.NAV-LIST ul {
+    list-style-type: none;
+    padding: 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem 1rem;
+    
+}
+
+.NAV-LIST ul li a {
+    padding: 0.5rem 1.5rem;
+    border-radius: 999px;
+
+    text-decoration: none;
+    color: white;
+    font-size: x-small;
+    font-family: 'classdisplay-medium';
+
+    transition: all 0.2s ease-in-out;
+}
+
+.NAV-LIST ul li a:hover {
+    background-color: white;
+    color: #ff913b;
+}
+
+.NAV-CONTEINER button {
+    padding: 0.2rem 2rem;
+    border-radius: 999px;
+    background-color: transparent;
+    border: 3px solid transparent;
+    color: white;
+    box-shadow: 0 0 0 2px white;
+    font-family: 'classdisplay-semibold';
+    font-size: x-small;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.15s ease-in;
+}
+.NAV-CONTEINER button:hover {
+    background-color: #ff6c47;
+    color: white;
+    box-shadow: 0px 0px 5px 1px #b63c46;
+}
+
+/* ISINYA */
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    max-width: 1000px;
+    margin-inline: auto;
+}
+.HP {
+    flex: 1;
+    height: 525.5px;
+    overflow: hidden;
+    margin-left: 3rem;
+}
+
+.HP img {
+    height: auto;
+    width: 350px;
+    margin-top: 2.2rem;
+    display: block;
+}
+.ITU {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-right: 5rem;
+}
+.PETUNJUK{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.PETUNJUK .IMAJIN img {
+    width: 400px;
+}
+.PETUNJUK .NAMA h1 {
+    font-family: 'classdisplay-bold';
+    font-size: 70px;
+    color: white;
+    margin-top: -1rem;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+}
+
+button {
+    padding: 0.2rem 2rem;
+    border-radius: 999px;
+    background-color: white;
+    border: 3px solid transparent;
+    color: #ff6c47;
+    font-family: 'classdisplay-bold';
+    font-size: large;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.15s ease-in;
+    
+}
+
+button:hover {
+    background-color: #ff6c47;
+    color: white;
+    box-shadow: 0px 0px 5px 1px #b63c46;
+}
+
+/* UKURAN PERLAYAR */
+@media screen and (min-height: 740px) {
+    main .PETUNJUK {
+        margin-top: 0rem;
+    }
+}
+@media screen and (min-height: 607px) {
+    main .HP {
+        height: 100%;
+    }
+    .PETUNJUK {
+        margin-top: -10rem;
+    }
+}
+@media screen and (max-width: 810px) {
+
+    /* NAVBAR */
+
+    .NAV-CONTEINER {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1.5rem;
+        padding-inline: 1.5rem;
+    }
+    .NAV-CONTEINER .LOGO img {
+        width: 150px;
+        flex-wrap: wrap;
+        
+    }
+    .NAV-CONTEINER .NAV-LIST ul {
+        flex-wrap: wrap;
+        gap: 2rem;
+        margin-top: -1rem;
+    }
+
+    /* BAGIAN UTAMA */
+    .ITU{
+        padding-right: 0rem;
+    }
+    main {
+        flex-direction: column-reverse;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    main .PETUNJUK {
+        flex-direction: column;
+    }
+    main .HP {
+        width: none;
+        padding-bottom: 2rem;
+        margin-left: 0rem;
+    }
+    .PETUNJUK .NAMA h1 {
+        font-size: 2.5rem;  
+        margin-top: 0;
+    }
+}
+
+@media screen and (max-width: 507px) {
+
+    /* NAVBAR */
+
+    .NAV-CONTEINER {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1.5rem;
+        padding-inline: 1.5rem;
+    }
+    .NAV-CONTEINER .LOGO img {
+        width: 150px;
+        flex-wrap: wrap;
+        
+    }
+    .NAV-CONTEINER .NAV-LIST ul {
+        flex-wrap: wrap;
+        gap: 0rem;
+        margin-top: -1rem;
+    }
+
+    /* BAGIAN UTAMA */
+    .ITU{
+        padding-right: 0rem;
+    }
+    main {
+        flex-direction: column-reverse;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    main .PETUNJUK {
+        flex-direction: column;
+    }
+    main .HP {
+        padding-bottom: 2rem;
+        margin-left: 0rem;
+    }
+    .PETUNJUK .NAMA h1 {
+        font-size: 2.5rem;  
+        margin-top: 0;
+    }
+}
